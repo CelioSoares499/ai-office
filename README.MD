@@ -1,6 +1,6 @@
 # AI Office
 
-plataforma experimental de gerenciamente e orquestração
+Plataforma experimental de gerenciamente e orquestração
 de agentes de Inteligência Artificial.
 
 ## Sobre o projeto
